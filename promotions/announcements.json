@@ -1,3 +1,15 @@
 {
-  Hi! Welcome to SpendTrak
+  "announcements": [
+    {
+      "id": "new-year-2027",
+      "title": { "en": "Happy New Year! 🎉", "hi": "…", "ta": "…" },
+      "body":  { "en": "Thanks for tracking with SpendTrak…" },
+      "start": "2026-12-31T00:00:00+05:30",
+      "end":   "2027-01-08T00:00:00+05:30",
+      "show": ["popup", "notification"],
+      "notifyAt": "2027-01-01T09:00:00+05:30",
+      "action": { "label": { "en": "Set a budget" }, "url": "/budgets" },
+      "when": { "minVersion": "2.7.1" }
+    }
+  ]
 }
